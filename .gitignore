@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+collapse_data/
+collapse_runs/*.npy
